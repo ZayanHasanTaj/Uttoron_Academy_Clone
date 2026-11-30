@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+.font-poppins {
+    font-family: "Poppins", sans-serif;
+}
+
+.font-hindi {
+    font-family: "Hind Siliguri", sans-serif;
+}
+
+.hind-siliguri-bold {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.custom-padding{
+    padding: 6px 36px 6px 12px;
+}
+
+
+.baloo-da-2 {
+  font-family: "Baloo Da 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 17px;
+}
+
+.transistion{
+    transition: all 0.2s ease-in-out;
+}
+
+.space{
+  width: 70vw;
+}
+
+.read-more-text--show{
+  display:block;
+}
+
+@media screen and (max-width: 1024px) {
+  .Moshla{
+    width: 75vw;
+  }
+  
+}
+
+/* html{
+    scroll-behavior: smooth;
+} */

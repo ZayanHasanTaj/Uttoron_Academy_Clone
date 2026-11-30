@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="icon" type="image/png" href="src/images/favicon.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Home - Uttoron Career &amp; Skill Academy</title>
+  </head>
+  <body class="font-poppins h-full">
+    <!-- All Section-->
+    <section class="all-section">
+      <div class="navup">
+        <nav-up>
+          <h2
+            class="bg-[#664ca7] text-white py-7 text-center text-[19px] sm:py-2 sm:text-[18px] z-[999]"
+          >
+            BCS কঠিন নয়; প্রস্তুতি যদি গোছানো হয়।
+          </h2>
+        </nav-up>
+      </div>
+
+      <!--Nav Section-->
+      <nav
+        class=" p-2 grid lg:p-3 w-full sticky top-0 bg-white z-40 shadow-lg"
+      >
+        <div
+          class="all-nav nav flex justify-between items-center p-2 lg:m-auto lg:w-[100vw] xl:w-[90vw]"
+        >
+          <!-- Logo -->
+          <div class="logo w-[120px] lg:w-[140px]  ">
+            <a href="index.html"
+              ><img src="src/images/logo-header-web view.png" alt="logo"
+            /></a>
+          </div>
+
+          <!-- Sidebar -->
+          <ul
+            id="sidebar"
+            class="fixed top-0 right-0 h-[100vh] w-[100vw] z-50 bg-gray-200 shadow-2xl flex-col justify-start items-start text-center font-[600] text-[18px] text-black transform translate-x-full transition-transform duration-500 ease-in-out lg:hidden"
+          >
+            <div
+              class="sidebar-logo flex justify-between px-6 py-2 sm:p-4 items-center mx-auto mb-2 mt-2"
+            >
+              <a href="index.html"
+                ><img src="src/images/logo-header-web view.png" alt="logo"
+              /></a>
+              <button
+                onclick="toggleSidebar()"
+                id="closeBtn"
+                class="text-[28px]"
+              >
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-t-2 border-white w-full"
+            >
+              <a href="about.html">ABOUT BCS</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="courses.html">OUR COURSES</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="question_bank.html">QUESTION BANK</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="notice_Circular.html">NOTICE & CIRCULAR</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="monthly_Affairs.html">MONTHLY AFFAIRS</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="exam_center.html">EXAM CENTER</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+8801521793453">+8801521793453</a>
+            </li>
+          </ul>
+
+          <!-- Desktop Menu -->
+          <ul
+            class="hidden lg:flex lg:gap-3 xl:gap-6 lg:font-[600] lg:text-[15px] xl:text-[15px] 2xl:text-[18px] lg:text-gray-700"
+          >
+            <li class="hover:text-black"><a href="about.html">About BCS</a></li>
+            <li class="hover:text-black">
+              <a href="courses.html">Our Courses</a>
+            </li>
+            <li class="hover:text-black">
+              <a href="question_bank.html">Question Bank</a>
+            </li>
+            <li class="hover:text-black"><a href="notice_Circular.html">Notice & Circular</a></li>
+            <li class="hover:text-black"><a href="monthly_Affairs.html">Monthly Affairs</a></li>
+            <li class="hover:text-black">
+              <a href="exam_center.html">Exam Center</a>
+            </li>
+          </ul>
+
+          <!-- Right Side -->
+          <div class="nav-right flex lg:justify-center lg:items-center">
+            <div
+              class="call hidden lg:block lg:text-xl lg:h-8 xl:h-10 lg:w-8 xl:w-10 xl:p-2 lg:p-1 lg:border-2 lg:border-black lg:rounded-full lg:text-[15px]"
+            >
+              <a href="tel:+8801521793453"><i class="fa-solid fa-phone"></i></a>
+            </div>
+            <div class="join mx-2">
+              <a href="joinnow.html"
+                ><button
+                  class="font-[600] text-[12px] border-2 border-[#cf1313] p-2 px-4 rounded-full hover:bg-[#cf1313] hover:text-white transition cursor-pointer lg:text-[12px] xl:text-[16px]"
+                >
+                  Join Now
+                </button></a
+              >
+            </div>
+            <!-- Hamburger / Close Button -->
+            <button
+              onclick="toggleSidebar()"
+              id="menuBtn"
+              class="lg:hidden text-[28px] flex items-center transition-transform duration-300"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <div class="privacyall w-[80vw] sm:w-[90vw] lg:w-[70vw] m-auto baloo-da-2 text-[16px] mt-16 sm:mt-25 mb-30">
+
+        <h1 class="text-[25px] hind-siliguri-bold sm:text-[38px] lg:text-[40px]">PRIVACY POLICY</h1>
+
+        <br>
+
+        <p class="text-[16px]">
+          Uttoron (www.uttoron.academy) is one of the initiatives of Udvash
+          Unmesh Online Care. The entire privacy policy totally aligns herein
+          for both the enterprise itself and the initiative.
+
+          <br />
+          <br />
+
+          Kindly read this privacy policy thoroughly so that you may learn more
+          about the ways in which we use and protect your personal information.
+          Udvash Unmesh Online Care is committed to the highest ethical
+          standards and is sensitive to the perspective that Uttoron would be
+          dealing with data and information that may be personal in nature. By
+          using this website and providing your personal information, you agree
+          to the terms of Udvash Unmesh Online Care’s online privacy policy and
+          to its processing of such personal information for the purposes
+          explained in this policy. As part of our normal operations we collect,
+          and in some cases, disclose information about you. By registering on
+          the site or by subscribing to a service and providing your contact
+          details (telephone, email, mobile number, shipping address, credit
+          card details etc), you agree that this action constitutes a consent,
+          for the purposes of the telemarketing laws, to receive information
+          about products and services (“Services”) from Udvash Unmesh Online
+          Care. You hereby agree to our contacting you pursuant to the business
+          relationship established using the information you provide to Uttoron.
+          We advise you to read this privacy policy regarding the collection,
+          use, and disclosure of or your information. If you are not comfortable
+          with any of the terms or policies described in this Privacy Policy,
+          you must discontinue use of our Website.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Privacy:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          Your privacy is of utmost importance to us. We follow stringent
+          procedures to protect the security of the information and or data
+          stored on our Website. The information that you have shared on our
+          Website is stored in a secure server with encryption and can be
+          accessed only for official purposes. Any of our employees who violate
+          our privacy and or security policies related to user’s data is subject
+          to disciplinary action, including possible termination and civil
+          and/or criminal prosecution.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Registration:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          On signing up on this Website, you are required to provide us with
+          certain basic mandatory information inter-alia including your e-mail
+          id, name, gender, password etc. Once the registration is completed,
+          the said email, password, roll, registration etc. or a certain
+          combination can be used to access your account every time you visit
+          our Website.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Information we collect from you:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          Uttoron collects information that is either anonymous or personally
+          identifiable. When you visit our site to read or download any
+          information, we collect and store the name of the domain from which
+          you access the internet, the date and time you access our site and the
+          internet address of the website from which you link to our site, the
+          search terms you enter into our search utility, browser software and
+          internet service provider you use and any other relevant information,
+          in order to improve security, analyze trends and administer the site.
+          Our analytic tools may also capture anonymous information such as your
+          demographic and geographic information, with a view to assist us in
+          improving customer experience. We use this information to evaluate
+          traffic patterns on our site, so that we can make it more useful to
+          our visitors. The information we learn from you helps us personalize
+          and continually improve your experience at our Website. We do not
+          voluntarily make this information available to third parties, nor do
+          we use it for any other purpose, except as set out herein. Set out
+          below are the types of information we gather:
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Information You Provide Us:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          We receive and store any information you enter on our Website or give
+          us in any other way, including but not limited to name, profile
+          picture, gender, email id, telephone number, mobile number, course
+          details, grade etc. in case you are a student or in the event you are
+          registered as a tutor, the information that we collect would
+          inter-alia include your name, school, school year, academic subject,
+          tutoring experience, CGPA, listed interests, tutoring subjects,
+          additional information on your tutoring areas of expertise etc. You
+          can choose not to provide certain information, but in such an event
+          you may not be able to take advantage of many of our features. We use
+          the information that you provide for such purposes as responding to
+          your requests, customizing future shopping for you, improving our
+          website, and communicating with you. Customers need to fill all the
+          mandatory information for placing an order with Uttoron. Uttoron has
+          the right to share limited details regarding the tutor and the student
+          subscriber with each other as per the requirements. However, at no
+          instance, the tutor or the student subscriber are allowed to share
+          personal information of any kind with each other during the course of
+          tutoring or otherwise. Any such act would be considered as a violation
+          of this policy and the accounts and services availed by respective
+          parties will be suspended / cancelled at the sole discretion of Udvash
+          Unmesh Online Care. E-mail Communications: Registration to Uttoron
+          Services shall entitle us to send you promotional and transactional
+          emails from Uttoron. Subscription to our newsletters entitles us to
+          send you periodic newsletters and promotional emails. If you do not
+          want to receive emails or any other communication from us, you may
+          unsubscribe by clicking on ‘unsubscribe’ at the footer of any email
+          received from Uttoron.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">SMS and Voice Communications:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          Upon subscribing to any services on our Website, we shall be entitled
+          to use your registered mobile number on the Website to send
+          transaction related SMS/Voice calls to you, irrespective of DND
+          services being activated on your mobile. We may occasionally send
+          promotional SMS/Voice Calls to your registered mobile number.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Automatic Information:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          We receive and store certain types of information whenever you
+          interact with us. For example, like many websites, we use “cookies,”
+          and we obtain certain types of information when your Web browser
+          accesses our website or advertisements and other content served by or
+          on behalf of Uttoron on other websites.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Payment Information:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          We do not store any Debit/Credit card, Internet banking details or any
+          other information related to these on our website. On clicking the
+          option Pay Now, you will be redirected to either Secure Payment
+          Gateway or Bank’s Net Banking website for completing the transaction.
+          You will then be required to enter your relevant card details or net
+          banking details on the page to complete the transaction. On successful
+          completion of the transaction, you will be redirected to our website.
+          It is to be noted that we will not be storing any bank related
+          information on our records and none of our staff will hold or be
+          exposed to this information.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Information from Other Sources:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          We may also receive relevant information from other sources and use
+          such information for providing better customer experience.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Information to Tutors:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          If you register to use the Service of Uttoron Care as a Tutor, your
+          name, school, school year, academic subject, tutoring experience,
+          listed interests, tutoring subjects, additional information on your
+          tutoring areas of expertise that you provide via the Services SNS
+          profile picture (or other profile picture provided by you), and
+          current online/office status may be publicly viewable via the Site.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Cookies:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          Some of our applications use cookies. The cookies are files which will
+          identify your computer or your “session” to our server as a unique
+          user when you visit pages on our website. Once you exit our site,
+          these “session cookies” expire (either when you close your browser or
+          later). We also use “tracking cookies” to collect information
+          regarding website usage (e.g., the number of visitors to different
+          sections of our website) to analyze traffic to our website and improve
+          user experience. We use cookies only to ensure your improved shopping
+          experience and not for obtaining or using any other personally
+          identifiable information about you. You may configure your browser to
+          prevent cookies from being set on your computer. If you reject
+          cookies, you may still use the site, but your ability to use some
+          features of the website may be limited and you may not be able to use
+          certain features of the website.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Social Media Links/Widgets:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          The Website may include certain social media features, such as the
+          ‘Facebook like’ button and widgets such as the ‘Share this button’ or
+          interactive mini-programs that run on the Website. On using these
+          features, the IP addresses of the user may be collected depending on
+          the page that is being visited and the Website may set appropriate
+          cookies to enable the feature to function properly. The social media
+          features and widgets are either hosted by a third party or hosted
+          directly on the Website.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Server Logs:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          In order to ensure easy and comfortable surfing on our Website, each
+          time you visit our Website, the server collects certain statistical
+          information. These statistics are only used to provide us information
+          in relation to the type of user using our website by maintaining
+          history of page viewed and at no point they identify the personal
+          details of the user. We may make use of this data to understand as to
+          how our Website is being used.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Security:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          We have in place appropriate technical and security measures to
+          prevent unauthorized or unlawful access to or accidental loss of or
+          destruction or damage to your information. When we collect data
+          through our website, we collect your personal details on a secured
+          server. The payment details are entered on the Payment Gateway’s or
+          Bank’s page on a secured SSL. The data is transferred between Bank and
+          gateways in an encrypted manner.
+          <br />
+          <br />
+
+          Udvash Unmesh Online Care utilizes various information security
+          measures such as firewalls, encrypted data transmission and other
+          security techniques to protect your personal data. However, please
+          keep in mind that transmitting information via the internet is never
+          completely secure and thus any information submitted may be
+          intercepted, collected, used or disclosed by others. As per our
+          security procedures we may occasionally request proof of identity
+          before we disclose personal information to you. You are responsible
+          for protecting against unauthorized access to your password and to
+          your computer. We are not responsible for the security or
+          confidentiality of communications you send to us through the internet
+          using email messages.
+        </p>
+      </div>
+
+      <!-- Footer Section-->
+    <footer class="bg-[#4d4d4d] font-hindi pb-6">
+
+        <div class="footerAll flex flex-col w-[90vw] m-auto pt-10 lg:flex-row lg:justify-around">
+            <div class="logo2 mb-5">
+            <a href="index.html"><img src="src/images/footer-logo.png" alt="Footer Logo Image"></a>
+        </div>
+
+        <div class="help leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Help</p>
+                <li><a class="hover:text-blue-500 transistion" href="exam_center.html">Branch List</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="terms_conditions.html">Terms & Conditions</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="contact_us.html">Contact Us</a></li>
+        </ul>
+        </div>
+
+        <div class="explore leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Explore</p>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://bpsc.gov.bd/">BPSC Link</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.udvash.com/HomePage">Udvash</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.unmesh.com/HomePage">Unmesh</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="book_correction.html">Book Correction</a></li>
+            </ul>
+        </div>
+
+        <div class="social text-white leading-[40px] mt-6">
+            <h3 class="text-white text-2xl font-bold">Get In Touch</h3>
+            <p>Address: Concord Tower (5th Floor), 14/A, 31/A, Tejkuni Para, Farmgate, Dhaka-1215.</p>
+            <p>Helpline: <a class="font-bold transistion hover:text-blue-500" href="tel:+8801521793453">+8801741291810</a></p>
+            <p>Email: <a class="font-bold transistion hover:text-blue-500" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=zayanhasantaj619@gmail.com&su=Hello&body=Hi%20there">mahidulislamjnu6@gmail.com</a></p>
+            <a href="#"><i class="fa-brands fa-facebook text-[37px] mt-4 mb-4 hover:text-blue-700 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram text-[37px] mt-4 mb-4 hover:text-orange-500 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube text-[37px] mt-4 mb-4 hover:text-red-700 transistion "></i></a>
+        </div>
+        </div>
+        <hr class="w-[90vw] m-auto border-1 border-[#a2a2a2]">
+        <div class="copyright text-[14px] w-[90vw] m-auto text-center text-white mt-4">
+            <p>Copyright © Uttoron Career & Skill Academy. All rights reserved. 2025 \\ Developed by <a class="font-bold transistion hover:text-blue-500" href="#">Mahidul Islam</a></p>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button 
+            id="scrollTopBtn"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" 
+            class="fixed bottom-6 right-6 bg-[#7b2171] text-white h-[40px] w-[40px] rounded-md shadow-lg hover:bg-pink-700 transition-all duration-500 opacity-0 pointer-events-none"
+            >
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+    </footer>
+    </section>
+
+    <script src="src/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="icon" type="image/png" href="src/images/favicon.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Home - Uttoron Career &amp; Skill Academy</title>
+  </head>
+  <body class="font-poppins h-full">
+    <!-- All Section-->
+    <section class="all-section">
+      <div class="navup">
+        <nav-up>
+          <h2
+            class="bg-[#664ca7] text-white py-7 text-center text-[19px] sm:py-2 sm:text-[18px] z-[999]"
+          >
+            BCS কঠিন নয়; প্রস্তুতি যদি গোছানো হয়।
+          </h2>
+        </nav-up>
+      </div>
+
+      <!--Nav Section-->
+<nav class=" p-2 grid lg:p-3 w-full sticky top-0 bg-white z-40 shadow-lg">
+  <div class="all-nav nav flex justify-between items-center p-2 lg:m-auto lg:w-[100vw] xl:w-[90vw]">
+    <!-- Logo -->
+    <div class="logo w-[120px] lg:w-[140px]  ">
+      <a href="index.html"><img src="src/images/logo-header-web view.png" alt="logo" /></a>
+    </div>
+
+    <!-- Sidebar -->
+    <ul id="sidebar"
+      class="fixed top-0 right-0 h-[100vh] w-[100vw] z-50 bg-gray-200 shadow-2xl 
+      flex-col justify-start items-start text-center font-[600] text-[18px] text-black 
+      transform translate-x-full transition-transform duration-500 ease-in-out
+      lg:hidden">
+      
+      <div class="sidebar-logo flex justify-between px-6 py-2 sm:p-4 items-center mx-auto mb-2 mt-2">
+        <a href="index.html"><img class="w-[100px]" src="src/images/logo-header-web view.png" alt="logo"></a>
+        <button onclick="toggleSidebar()" id="closeBtn" class="text-[28px]">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-t-2 border-white w-full"><a href="about.html">ABOUT BCS</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="courses.html">OUR COURSES</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="question_bank.html">QUESTION BANK</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="notice_Circular.html">NOTICE & CIRCULAR</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="monthly_Affairs.html">MONTHLY AFFAIRS</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="exam_center.html">EXAM CENTER</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full">
+        <i class="fa-solid fa-phone"></i> <a href="tel:+8801521793453">+8801521793453</a>
+      </li>
+    </ul>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex lg:gap-3 xl:gap-6 lg:font-[600] lg:text-[15px] xl:text-[15px] 2xl:text-[18px] lg:text-gray-700">
+      <li class="hover:text-black"><a href="about.html">About BCS</a></li>
+      <li class="hover:text-black"><a href="courses.html">Our Courses</a></li>
+      <li class="hover:text-black"><a href="question_bank.html">Question Bank</a></li>
+      <li class="hover:text-black"><a href="notice_Circular.html">Notice & Circular</a></li>
+      <li class="hover:text-black"><a href="monthly_Affairs.html">Monthly Affairs</a></li>
+      <li class="hover:text-black"><a href="exam_center.html">Exam Center</a></li>
+    </ul>
+
+    <!-- Right Side -->
+    <div class="nav-right flex lg:justify-center lg:items-center">
+      <div class="call hidden lg:block lg:text-xl lg:h-8 xl:h-10 lg:w-8 xl:w-10 xl:p-2 lg:p-1 lg:border-2 lg:border-black lg:rounded-full lg:text-[15px]">
+        <a href="tel:+8801521793453"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="join mx-2">
+        <a href="joinnow.html"><button
+            class="hidden font-[600] text-[12px] border-2 border-[#cf1313] p-2 px-4 rounded-full hover:bg-[#cf1313] hover:text-white transition cursor-pointer lg:text-[12px] xl:text-[16px]">Join
+            Now</button></a>
+      </div>
+      <!-- Hamburger / Close Button -->
+      <button onclick="toggleSidebar()" id="menuBtn"
+        class="lg:hidden text-[28px] flex items-center transition-transform duration-300">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+      <!--Student Login-->
+      <div
+        class="student-login flex flex-col sm:flex-row items-center justify-center h-screen bg-purple-950"
+      >
+        <div class="mm flex flex-col sm:flex-row items-center justify-center lg:gap-15 xl:gap-20 sm:gap-5">
+            <div class="left1 mt-10 mb-10 lg:mb-0 lg:mt-0 flex items-center justify-center m-auto ">
+        <img class="rounded-2xl lg:h-[280px] lg:w-[500px] sm:h-[190px] sm:w-[350px] " width="300" height="160" src="src/images/world-book.png"></img>
+      </div>
+
+        <div class="right1 flex flex-col items-center justify-center h-[400px] w-[350px] xl:w-[700px] lg:w-[600px] m-auto bg-purple-400 rounded-2xl mb-10 sm:mb-0">
+            <h1 class="text-3xl font-bold mb-1 lg:text-5xl xl:text-6xl">REGISTRATION FORM</h1>
+            <h2 class="text-xl text-gray-800 font-bold mb-6 lg:text-4xl xl:text-5xl">IT'S SIMPLE & EASY</h2>
+        <form>
+          <div class="mb-4 flex flex-col">
+            <input
+              type="text"
+              id="username"
+              name="username"
+              class="border border-black p-2 w-full sm:w-[300px] rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 bg-white mb-5 "
+              placeholder="Enter your registration number"
+              required
+            />
+            <input
+              type="number"
+              id="number"
+              name="number"
+              class="border border-black p-2 w-full sm:w-[300px] rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 bg-white "
+              placeholder="Enter your registration number"
+              required
+            />
+          </div>
+          <div class="flex flex-col justify-center">
+            <button
+              class="p-2 py-[10px] px-[40px] mb-10 mt-10 rounded-full text-white md:text-lg font-[600] font-bol bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20 transition-all duration-300 ease-in-out hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-105 hover:shadow-2xl"
+            >
+              <a href="#">Next <i class="fa-solid fa-arrow-right"></i></a>
+            </button>
+
+          </div>
+        </form>
+        </div>
+        </div>
+      
+      </div>
+
+      <!-- Footer Section-->
+    <footer class="bg-[#4d4d4d] font-hindi pb-6">
+
+        <div class="footerAll flex flex-col w-[90vw] m-auto pt-10 lg:flex-row lg:justify-around">
+            <div class="logo2 mb-5">
+            <a href="index.html"><img src="src/images/footer-logo.png" alt="Footer Logo Image"></a>
+        </div>
+
+        <div class="help leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Help</p>
+                <li><a class="hover:text-blue-500 transistion" href="exam_center.html">Branch List</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="terms_conditions.html">Terms & Conditions</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="contact_us.html">Contact Us</a></li>
+        </ul>
+        </div>
+
+        <div class="explore leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Explore</p>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://bpsc.gov.bd/">BPSC Link</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.udvash.com/HomePage">Udvash</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.unmesh.com/HomePage">Unmesh</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="book_correction.html">Book Correction</a></li>
+            </ul>
+        </div>
+
+        <div class="social text-white leading-[40px] mt-6">
+            <h3 class="text-white text-2xl font-bold">Get In Touch</h3>
+            <p>Address: Concord Tower (5th Floor), 14/A, 31/A, Tejkuni Para, Farmgate, Dhaka-1215.</p>
+            <p>Helpline: <a class="font-bold transistion hover:text-blue-500" href="tel:+8801521793453">+8801741291810</a></p>
+            <p>Email: <a class="font-bold transistion hover:text-blue-500" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=zayanhasantaj619@gmail.com&su=Hello&body=Hi%20there">mahidulislamjnu6@gmail.com</a></p>
+            <a href="#"><i class="fa-brands fa-facebook text-[37px] mt-4 mb-4 hover:text-blue-700 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram text-[37px] mt-4 mb-4 hover:text-orange-500 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube text-[37px] mt-4 mb-4 hover:text-red-700 transistion "></i></a>
+        </div>
+        </div>
+        <hr class="w-[90vw] m-auto border-1 border-[#a2a2a2]">
+        <div class="copyright text-[14px] w-[90vw] m-auto text-center text-white mt-4">
+            <p>Copyright © Uttoron Career & Skill Academy. All rights reserved. 2025 \\ Developed by <a class="font-bold transistion hover:text-blue-500" href="#">Mahidul Islam</a></p>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button 
+            id="scrollTopBtn"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" 
+            class="fixed bottom-6 right-6 bg-[#7b2171] text-white h-[40px] w-[40px] rounded-md shadow-lg hover:bg-pink-700 transition-all duration-500 opacity-0 pointer-events-none"
+            >
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+    </footer>
+    </section>
+
+    <script src="src/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="icon" type="image/png" href="src/images/favicon.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Home - Uttoron Career &amp; Skill Academy</title>
+  </head>
+  <body class="font-poppins h-full">
+    <!-- All Section-->
+    <section class="all-section">
+      <div class="navup">
+        <nav-up>
+          <h2
+            class="bg-[#664ca7] text-white py-7 text-center text-[19px] sm:py-2 sm:text-[18px] z-[999]"
+          >
+            BCS কঠিন নয়; প্রস্তুতি যদি গোছানো হয়।
+          </h2>
+        </nav-up>
+      </div>
+
+      <!--Nav Section-->
+      <nav
+        class=" p-2 grid lg:p-3 w-full sticky top-0 bg-white z-40 shadow-lg"
+      >
+        <div
+          class="all-nav nav flex justify-between items-center p-2 lg:m-auto lg:w-[100vw] xl:w-[90vw]"
+        >
+          <!-- Logo -->
+          <div class="logo w-[120px] lg:w-[140px]  ">
+            <a href="index.html"
+              ><img src="src/images/logo-header-web view.png" alt="logo"
+            /></a>
+          </div>
+
+          <!-- Sidebar -->
+          <ul
+            id="sidebar"
+            class="fixed top-0 right-0 h-[100vh] w-[100vw] z-50 bg-gray-200 shadow-2xl flex-col justify-start items-start text-center font-[600] text-[18px] text-black transform translate-x-full transition-transform duration-500 ease-in-out lg:hidden"
+          >
+            <div
+              class="sidebar-logo flex justify-between px-6 py-2 sm:p-4 items-center mx-auto mb-2 mt-2"
+            >
+              <a href="index.html"
+                ><img src="src/images/logo-header-web view.png" alt="logo"
+              /></a>
+              <button
+                onclick="toggleSidebar()"
+                id="closeBtn"
+                class="text-[28px]"
+              >
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-t-2 border-white w-full"
+            >
+              <a href="about.html">ABOUT BCS</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="courses.html">OUR COURSES</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="question_bank.html">QUESTION BANK</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="notice_Circular.html">NOTICE & CIRCULAR</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="monthly_Affairs.html">MONTHLY AFFAIRS</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <a href="exam_center.html">EXAM CENTER</a>
+            </li>
+            <li
+              class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"
+            >
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+8801521793453">+8801521793453</a>
+            </li>
+          </ul>
+
+          <!-- Desktop Menu -->
+          <ul
+            class="hidden lg:flex lg:gap-3 xl:gap-6 lg:font-[600] lg:text-[15px] xl:text-[15px] 2xl:text-[18px] lg:text-gray-700"
+          >
+            <li class="hover:text-black"><a href="about.html">About BCS</a></li>
+            <li class="hover:text-black">
+              <a href="courses.html">Our Courses</a>
+            </li>
+            <li class="hover:text-black">
+              <a href="question_bank.html">Question Bank</a>
+            </li>
+            <li class="hover:text-black"><a href="notice_Circular.html">Notice & Circular</a></li>
+            <li class="hover:text-black"><a href="monthly_Affairs.html">Monthly Affairs</a></li>
+            <li class="hover:text-black">
+              <a href="exam_center.html">Exam Center</a>
+            </li>
+          </ul>
+
+          <!-- Right Side -->
+          <div class="nav-right flex lg:justify-center lg:items-center">
+            <div
+              class="call hidden lg:block lg:text-xl lg:h-8 xl:h-10 lg:w-8 xl:w-10 xl:p-2 lg:p-1 lg:border-2 lg:border-black lg:rounded-full lg:text-[15px]"
+            >
+              <a href="tel:+8801521793453"><i class="fa-solid fa-phone"></i></a>
+            </div>
+            <div class="join mx-2">
+              <a href="joinnow.html"
+                ><button
+                  class="font-[600] text-[12px] border-2 border-[#cf1313] p-2 px-4 rounded-full hover:bg-[#cf1313] hover:text-white transition cursor-pointer lg:text-[12px] xl:text-[16px]"
+                >
+                  Join Now
+                </button></a
+              >
+            </div>
+            <!-- Hamburger / Close Button -->
+            <button
+              onclick="toggleSidebar()"
+              id="menuBtn"
+              class="lg:hidden text-[28px] flex items-center transition-transform duration-300"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <div class="privacyall w-[80vw] sm:w-[90vw] lg:w-[70vw] m-auto baloo-da-2 text-[16px] mt-16 sm:mt-25 mb-30">
+
+        <h1 class="text-[25px] hind-siliguri-bold sm:text-[38px] lg:text-[40px]">Terms and Conditions</h1>
+
+        <br>
+
+        <p class="text-[16px]">
+          The website of Uttoron (www.uttoron.academy) is owned and operated by Udvash Unmesh Online Care. Uttoron is one of the initiatives of Udvash Unmesh Online Care. Kindly read the given terms and conditions carefully as your use of the service are subject to your acceptance of and compliance with the following terms and conditions (“Terms”) as the Terms constitute a binding contract and or agreement between you and Uttoron. By accessing this Website, subscribing to or using any of its services you agree that you have read, understood and are bound by the Terms, irrespective of how you subscribe to or use the services. If you do not want to be bound by the Terms, you must not subscribe to or use our services. If you want to ask anything about the Terms or have any comments or suggestions or complaints on or about our Website, kindly email us at info@uttoron.academy or call us on 09666775566
+
+          <br />
+          <br />
+
+          The terms & conditions set out in this Website may be altered/amended from time to time depending on the policies of Uttoron and the prevailing market conditions. You are recommended to read and understand the terms as often as possible as it may not be possible for us to inform you on every change that occurs in the terms & conditions.
+
+          <br>
+          <br>
+
+          The Terms are effective upon acceptance and govern the relationship between you and us including the provision of any of the Services on our Website. In the event the Terms conflict with any other document/policy/content on our Website, the Terms will prevail over them, for the purposes of usage of the Website. If you do not agree to be bound by the Terms and the Privacy Policy, you may not use our Website in any way and should exit.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Eligibility for Use:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          Use of the Website is available only to persons who can form legally binding contracts If you are a minor i.e. under the age of 18 years, you shall not register as a User of the Website and shall not transact on or use the Website without having permission from your guardian. The site reserves the right to terminate your subscription and/or refuse to provide you the access to the Website if it is found that you are if you are not paid and not eligible.
+
+          <br>
+          <br>
+
+          You are prohibited from selling, trading, or otherwise transferring your account to any other party. The site owns no responsibility in any manner over any dispute arising out of transactions by any third party using your account/e-mail provided by you to the site or payments made by any of the payment methods by any third party. We make no representation that any products or services referred to in the materials on this website are appropriate for use, or available outside Bangladesh. Those who choose to access this Website from outside Bangladesh are responsible for compliance with local laws if and to the extent local laws are applicable.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Content Accuracy:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          This site takes utmost care in the preparation of the content of this Website. It disclaims all warranties, express or implied, as to the accuracy of the information contained in any of the materials on this Website except to the extent permitted by applicable law. This site shall not be liable to any person for any loss or damage which may arise from the use of any of the information contained in any of the materials on this Website.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Electronic Communications:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          When you visit this website or send email(s) to us, you are communicating with us electronically. You consent to receive communications from this site. We will communicate with you by email or SMS. You agree that all disclosures, agreements, notices, and other communications that Uttoron provides to you electronically satisfy all legal requirements.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">SMS Communication:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          On registering with Uttoron, you agree that this site may use your registered mobile number on the Website to send SMS to you.
+
+          <br>
+          <br>
+
+          Account and Registration Obligations:In consideration of your use of this Website, you represent that you are of legal age to enter into a binding contract and are not a person barred from receiving services under the laws as applicable in Bangladesh. You also agree to provide accurate, true, current and complete information about yourself as prompted by this Website’s registration form or any information provided by you by other means of communication. If you provide any information that is false, inaccurate, not current or incomplete (or becomes untrue, inaccurate, not current or incomplete), or the site has reasonable grounds to suspect that such information is false, inaccurate, not current or incomplete, Uttoron has the right to suspend or terminate your account and refuse any and all current or future use of this Website or any part thereof.
+
+          <br>
+          <br>
+
+          “Your Information” is defined as any information you provide during the registration, buying or listing process, in the feedback area or through any email. Uttoron will protect Your Information in accordance with its Privacy Policy. If you use the Site, you are responsible for maintaining the confidentiality of Your Login ID/ Password/Registration number/Roll and for restricting access to your computer, and you agree to accept responsibility for all activities that occur under Your Login ID or Password. Uttoron shall not be liable to any person for any loss or damage which may arise as a result of any failure by you to protect your password or account. You undertake to indemnify and keep indemnified to Uttoron for any loss, claim and damage, costs including legal and professional costs relating to your responsibility or liability or failure including those aforesaid. You agree to notify Uttoron immediately of any unauthorized use of your account or any other breach of security. Udvash Unmesh Online Care reserves the right to refuse service, terminate accounts or remove or edit content in its sole discretion.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Mobile Financial Service (MFS), Internet Banking and Debit/Credit Card Transaction:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          You agree, understand and confirm that the MFS details provided by you for availing the services on this site is correct. You further agree and undertake to provide the correct and valid debit/credit card details while making payment on this website. We do not store any information related to your Debit/Credit card or Internet banking. In case we do not receive an authorization from the respective bank or the transaction gets interrupted due to any reason, the transaction will be treated as failed and no order will be processed for that transaction. In this case, if any amount has been deducted from your account, the same will be credited back. We shall not be liable in any event, for any card fraud that occurs to you. The liability for use of a card fraudulently will be on you and the onus to ‘prove otherwise’ shall be exclusively on you.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Fraudulent /Declined Transactions:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          The site’s payment partners (being the Payment Gateways and facilitators and Banks) and its fraud detection team constantly monitor your account in order to avoid fraudulent accounts and transactions. We reserve the right to initiate legal proceedings against any such persons for fraudulent use of this Website and any other unlawful acts or omissions in breach of these terms and conditions. In the event of detection of any fraudulent or declined transaction, prior to initiation of legal actions, Uttoron reserves the right to immediately delete such user account(s) and or dishonour all past and pending orders without any liability. For the purpose of this clause, Uttoron shall owe no liability for any refunds.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Cancellations and Refunds Policy:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          Users once admitted for a specific program/service, paid amount will be reflected on the user account. Users can avail the opportunity to migrate from an admitted program/service to another program/service based on availability and their funds will be adjusted but not refunded. Due to a technical error, while making payment, if a user pays more than the agreed amount, then the user has to claim the refund of the paid extra amount within 3 days and then refund will be done within 7-10 working days. For payments made using Mobile Financial Service, Debit/Credit Card, Internet Banking users will be refunded in their respective payment method. If the user is not refunded within this time, he/she has to write to us at info@uttoron.academy and we shall investigate.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Abuse or Misuse of the Website:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          The user hereby agrees that the user shall neither by itself nor be part of any kind of abuse or misuse of the Website in any manner whatsoever. By availing to the live online class sessions available on the Website, the user agrees that, apart from not sharing any kind of personal information of any kind with any other party, the user shall also ensure that he/she shall not inter-alia share, display, convey, transmit or portray abusive content of any kind in any manner whatsoever. Similarly, in case the user feels that there is any kind of abusive content or such other information shared or displayed by any other party, the user shall immediately report the case at info@uttoron.academy.
+
+          <br>
+          <br>
+
+          Likewise, the user hereby also agrees that he/she shall not inter-alia share, display or transmit any copyrighted material which he/she is not permitted to do so in the course of the facilities availed from the Website. The user shall be entitled to share only such materials which have an open source code and that they have specifically permitted the user to share. In case, the user shares any of the copyrighted materials to any other party without the prior written consent, the user shall be liable for such actions taken against it by Uttoron and any aggrieved third party for violations of the intellectual property rights of such parties.
+
+          <br>
+          <br>
+
+          You agree and confirm that you shall not use the Website for any of the following purposes:Disseminating any unlawful, harassing, libelous, abusive, threatening, harmful, vulgar, obscene, or otherwise objectionable material.
+
+          <br>
+          <br>
+
+          Transmitting material that encourages conduct that constitutes a criminal offence, results in civil liability or otherwise breaches any relevant laws, regulations or code of practice.
+
+          <br>
+          <br>
+
+          Using, displaying, mirroring or framing the Site, or any individual element within the Site or services, its trademark, logo or other proprietary information, or the layout and design of any page or form contained on a page, without Udvash Unmesh Online Care’s express written consent.
+
+          <br>
+          <br>
+
+          Gaining unauthorized access to other computer systems.
+
+          <br>
+          <br>
+
+          Interfering with any other person’s use or enjoyment of the Site.
+
+          <br>
+          <br>
+
+          Interfering or disrupting networks or web sites connected to the Site.
+
+          <br>
+          <br>
+
+          Making, transmitting or storing electronic copies of materials protected by copyright without the permission of the copyright owner.
+
+          <br>
+          <br>
+
+          Collecting or storing any personally identifiable information from the Site or services from other users of the Site or services without their express permission.
+
+          <br>
+          <br>
+
+          Impersonating or misrepresenting your affiliation with any person or entity.
+
+          <br>
+          <br>
+
+          Breaching or violating any applicable laws, rules or regulations.
+
+          <br>
+          <br>
+
+          Encouraging or enabling any other individual to do any of the foregoing.
+
+          <br>
+          <br>
+
+          You also Agree and Confirm
+
+          <br>
+          <br>
+
+          That you shall use the services provided by us, for lawful purposes only and shall comply with all applicable laws and regulations while using the Website and transacting on the Website.
+
+          <br>
+          <br>
+
+          You shall provide authentic, accurate and true information in all instances where such information is required from you. We reserve the right to confirm and validate the information and other details provided by you at any point of time. If upon confirmation your details are found to be false (wholly or partly), Uttoron has the right as well as the sole discretion to reject your registration and debar you from using the service.
+
+          <br>
+          <br>
+
+          That neither you nor the tutor shall share their respective personal details including any kind of contact information with each other. In the event the user becomes aware of any such information, the user shall intimate Uttoron about the same as soon as possible.
+
+          <br>
+          <br>
+
+          That you shall access the services available on this Website and transact at your sole risk and shall use your best and prudent judgment before entering into any transaction through this Website.
+
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Reviews, Feedback & Submissions:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          All reviews, comments, feedback, postcards, suggestions, ideas, and other submissions disclosed, submitted or offered on or by this Website, submitted or offered in connection with your use of its Website (collectively, the “Comments”) shall become and remain as Uttoron’s property. Such disclosure, submission or offer of any Comments shall constitute an assignment to Uttoron of all worldwide rights, titles and interests in all copyrights and other intellectual properties in the Comments. Thus, Uttoron owns exclusively all such rights, titles and interests and shall not be limited in any way in its use, commercial or otherwise, of any Comments. The site will be entitled to use, reproduce, disclose, modify, adapt, create derivative works from, publish, display and distribute any Comments you submit for any purpose whatsoever, without restriction and without compensating you in any way. Uttoron is and shall be under no obligation (1) to maintain any Comments in confidence; (2) to pay you any compensation for any Comments or use of comments; or (3) to respond to any Comments. You agree that any Comments submitted by you to the Website shall not violate this policy or any right of any third party, including copyright, trademark, privacy or other personal or proprietary right(s), and shall not cause injury to any person or entity. You further agree that no Comments submitted by you to Uttoron Website will be or contain libelous or otherwise unlawful, threatening, abusive or obscene material, or contain software viruses, bugs, political campaigning, commercial solicitation, chain letters, mass mailings or any form of “spam”.
+
+          <br>
+          <br>
+
+          Uttoron reserves the right, but not the obligation, to monitor and edit or remove any Comments submitted to its Website. You grant Uttoron the right to use the name that you submit in connection with any Comments. You undertake not to use a false email address, impersonate any person or entity, or otherwise mislead as to the origin of any Comments you submit. You are and shall remain solely responsible for the content of any Comments that you make and you agree to indemnify Uttoron and its affiliates for all claims resulting from any Comments you submit. Uttoron and its affiliates take no responsibility and assume no liability for any Comments submitted by you or any third party.
+        </p>
+
+        <br />
+
+        <h2 class="text-[16px] font-bold">Modification in Terms & Conditions of Service:</h2>
+
+        <br />
+
+        <p class="text-[16px]">
+          These Terms shall be construed in accord with the applicable laws of Bangladesh. The Courts at Dhaka shall have exclusive jurisdiction in any proceedings arising out of these Terms.
+
+          <br>
+          <br>
+
+          In case of any dispute or difference either in interpretation or otherwise, of any terms of these Terms of Use, the same shall be referred to an independent arbitrator who will be appointed by Udvash Unmesh Online Care and such arbitrator’s decision shall be final and binding on you. The above arbitration shall be in accordance with the Arbitration and Conciliation Act, 2001 as amended time to time. The arbitration shall be conducted in English language and shall be held in Dhaka.
+
+          <br>
+          <br>
+
+          Udvash Unmesh Online Care may at any time modify the Terms of its Website without any prior notification to the user. Should you wish to terminate your account due to a modification to the Terms or the Privacy Policy, you may do so by contacting us. However, if you continue to use the service you shall be deemed to have agreed to accept and abide by the modified Terms of this Website.
+        </p>
+
+      </div>
+
+      <!-- Footer Section-->
+    <footer class="bg-[#4d4d4d] font-hindi pb-6">
+
+        <div class="footerAll flex flex-col w-[90vw] m-auto pt-10 lg:flex-row lg:justify-around">
+            <div class="logo2 mb-5">
+            <a href="index.html"><img src="src/images/footer-logo.png" alt="Footer Logo Image"></a>
+        </div>
+
+        <div class="help leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Help</p>
+                <li><a class="hover:text-blue-500 transistion" href="exam_center.html">Branch List</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="terms_conditions.html">Terms & Conditions</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="contact_us.html">Contact Us</a></li>
+        </ul>
+        </div>
+
+        <div class="explore leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Explore</p>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://bpsc.gov.bd/">BPSC Link</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.udvash.com/HomePage">Udvash</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.unmesh.com/HomePage">Unmesh</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="book_correction.html">Book Correction</a></li>
+            </ul>
+        </div>
+
+        <div class="social text-white leading-[40px] mt-6">
+            <h3 class="text-white text-2xl font-bold">Get In Touch</h3>
+            <p>Address: Concord Tower (5th Floor), 14/A, 31/A, Tejkuni Para, Farmgate, Dhaka-1215.</p>
+            <p>Helpline: <a class="font-bold transistion hover:text-blue-500" href="tel:+8801521793453">+8801741291810</a></p>
+            <p>Email: <a class="font-bold transistion hover:text-blue-500" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=zayanhasantaj619@gmail.com&su=Hello&body=Hi%20there">mahidulislamjnu6@gmail.com</a></p>
+            <a href="#"><i class="fa-brands fa-facebook text-[37px] mt-4 mb-4 hover:text-blue-700 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram text-[37px] mt-4 mb-4 hover:text-orange-500 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube text-[37px] mt-4 mb-4 hover:text-red-700 transistion "></i></a>
+        </div>
+        </div>
+        <hr class="w-[90vw] m-auto border-1 border-[#a2a2a2]">
+        <div class="copyright text-[14px] w-[90vw] m-auto text-center text-white mt-4">
+            <p>Copyright © Uttoron Career & Skill Academy. All rights reserved. 2025 \\ Developed by <a class="font-bold transistion hover:text-blue-500" href="#">Mahidul Islam</a></p>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button 
+            id="scrollTopBtn"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" 
+            class="fixed bottom-6 right-6 bg-[#7b2171] text-white h-[40px] w-[40px] rounded-md shadow-lg hover:bg-pink-700 transition-all duration-500 opacity-0 pointer-events-none"
+            >
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+    </footer>
+    </section>
+
+    <script src="src/js/app.js"></script>
+  </body>
+</html>

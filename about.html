@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="icon" type="image/png" href="src/images/favicon.png" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap" rel="stylesheet">
+
+    <title>Home - Uttoron Career &amp; Skill Academy</title>
+  </head>
+  <body class="font-poppins h-full ">
+    <!-- All Section-->
+    <section class="all-section " >
+
+      <div class="navup">
+        <nav-up>
+          <h2 class="bg-[#664ca7] text-white py-4 text-center text-[17px] sm:py-2 sm:text-[18px] z-[999]" >BCS কঠিন নয়; প্রস্তুতি যদি গোছানো হয়।</h2>
+        </nav-up>
+      </div>
+
+      <!--Nav Section-->
+<nav class=" p-2 grid lg:p-3 w-full sticky top-0 bg-white z-40 shadow-lg">
+  <div class="all-nav nav flex justify-between items-center p-2 lg:m-auto lg:w-[100vw] xl:w-[90vw]">
+    <!-- Logo -->
+    <div class="logo w-[120px] lg:w-[140px]  ">
+      <a href="index.html"><img src="src/images/logo-header-web view.png" alt="logo" /></a>
+    </div>
+
+    <!-- Sidebar -->
+    <ul id="sidebar"
+      class="fixed top-0 right-0 h-[100vh] w-[100vw] z-50 bg-gray-200 shadow-2xl 
+      flex-col justify-start items-start text-center font-[600] text-[18px] text-black 
+      transform translate-x-full transition-transform duration-500 ease-in-out
+      lg:hidden">
+      
+      <div class="sidebar-logo flex justify-between px-6 py-2 sm:p-4 items-center mx-auto mb-2 mt-2">
+        <a href="index.html"><img class="w-[100px]" src="src/images/logo-header-web view.png" alt="logo"></a>
+        <button onclick="toggleSidebar()" id="closeBtn" class="text-[28px]">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-t-2 border-white w-full"><a href="about.html">ABOUT BCS</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="courses.html">OUR COURSES</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="question_bank.html">QUESTION BANK</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="notice_Circular.html">NOTICE & CIRCULAR</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="monthly_Affairs.html">MONTHLY AFFAIRS</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="exam_center.html">EXAM CENTER</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full">
+        <i class="fa-solid fa-phone"></i> <a href="tel:+8801521793453">+8801521793453</a>
+      </li>
+    </ul>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex lg:gap-3 xl:gap-6 lg:font-[600] lg:text-[15px] xl:text-[15px] 2xl:text-[18px] lg:text-gray-700">
+      <li class="hover:text-black"><a href="about.html">About BCS</a></li>
+      <li class="hover:text-black"><a href="courses.html">Our Courses</a></li>
+      <li class="hover:text-black"><a href="question_bank.html">Question Bank</a></li>
+      <li class="hover:text-black"><a href="notice_Circular.html">Notice & Circular</a></li>
+      <li class="hover:text-black"><a href="monthly_Affairs.html">Monthly Affairs</a></li>
+      <li class="hover:text-black"><a href="exam_center.html">Exam Center</a></li>
+    </ul>
+
+    <!-- Right Side -->
+    <div class="nav-right flex lg:justify-center lg:items-center">
+      <div class="call hidden lg:block lg:text-xl lg:h-8 xl:h-10 lg:w-8 xl:w-10 xl:p-2 lg:p-1 lg:border-2 lg:border-black lg:rounded-full lg:text-[15px]">
+        <a href="tel:+8801521793453"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="join mx-2">
+        <a href="joinnow.html"><button
+            class="font-[600] text-[12px] border-2 border-[#cf1313] p-2 px-4 rounded-full hover:bg-[#cf1313] hover:text-white transition cursor-pointer lg:text-[12px] xl:text-[16px]">Join
+            Now</button></a>
+      </div>
+      <!-- Hamburger / Close Button -->
+      <button onclick="toggleSidebar()" id="menuBtn"
+        class="lg:hidden text-[28px] flex items-center transition-transform duration-300">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+      <!--About Section-->
+      <section class="aboutus flex justify-center items-center baloo-da-2 w-[90vw] md:w-[80vw] m-auto">
+        <div class="left-container">
+            <h1 class="text-black text-[27px] font-bold text-center mb-4 mt-10 md:text-[30px] lg:text-[40px]">About BCS</h1>
+
+            <p>BCS এর পূর্ণ রূপ হচ্ছে Bangladesh Civil Service, যেখানে ক্যাডার কর্মকর্তা হিসেবে যোগদান করার জন্য যে পরীক্ষা দিতে হয় সেটাই আসলে বিসিএস পরীক্ষা। একটা দেশের সরকারি চাকরিকে আমরা প্রধানত দুই ভাগে ভাগ করতে পারি, একটা হলো সামরিক বা মিলিটারি সার্ভিস, আরেকটা হলো বেসামরিক বা সিভিল সার্ভিস। বাংলাদেশ সরকারি কর্ম কমিশন (BPSC) গেজেট প্রকাশ করে ক্যাডার হিসেবে বাংলাদেশ সিভিল সার্ভিসে নিয়োগ দেয়ার জন্য যে পরীক্ষা গ্রহণ করে সেটাই হলো বিসিএস পরীক্ষা।
+            <br> <br>
+            ক্যাডার এর অর্থ হচ্ছে কিছু লোককে নিয়ে গঠিত একটা দল, যাদেরকে একটা বিশেষ কার্য সম্পাদনের জন্য বিশেষভাবে প্রশিক্ষণ দেয়া হয়। সরকারি কর্ম কমিশন একটি স্বায়ত্বশাসিত সংস্থা, যার দায়িত্ব সরকারি চাকরিতে নিয়োগ সংক্রান্ত দায়িত্ব পালন করা। এটিকে ইংরেজিতে পাবলিক সার্ভিস কমিশন হিসেবে উল্লেখ করা হয়। এটি একটি সাংবিধানিক ও স্বাধীন সংস্থা। একজন চেয়ারম্যান এবং কয়েকজন সদস্য সমন্বয়ে পাঁচ বছর মেয়াদের জন্য কমিশন গঠিত হয়। বাংলাদেশের রাষ্ট্রপতি কমিশনের চেয়ারম্যান এবং সদস্যদের নিয়োগ প্রদান করেন। বিসিএস ক্যাডার কর্মকর্তা হিসেবে  সাধারণত দুই ধরনের ক্যাডার পদে নিয়োগ দেয়া হয়। একটি হচ্ছে  ‘সাধারণ ক্যাডার’ এবং অন্যটি ‘কারিগরি বা পেশাগত ক্যাডার’ পদ।</p>
+            <br>
+
+            <h2 class="font-bold text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">আবেদনের যোগ্যতাঃ</h2>
+
+            <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">শিক্ষাগত যোগ্যতা</h2>
+
+            <p>(১) আবেদনপত্রে উল্লেখিত ক্যাডার পদের জন্য কোন প্রার্থীর বিসিএস পরীক্ষার বিজ্ঞাপনে উল্লেখিত শিক্ষাগত যোগ্যতা না থাকলে তিনি পরীক্ষায় অংশগ্রহণ করতে পারবেন না।
+
+            <br>
+            <br>
+
+            (২) যদি কোন প্রার্থী কোন স্বীকৃত বিশ্ববিদ্যালয়ের এমন কোন পরীক্ষায় অবতীর্ণ হয়ে থাকেন যাতে চাহিদাকৃত শ্রেণি বা বিভাগসহ পাস করলে তিনি বিসিএস পরীক্ষা দেওয়ার যোগ্যতা অর্জন করবেন, তাহলে তিনি বিসিএস পরীক্ষায় অংশগ্রহণের জন্য আবেদন করতে পারবেন। তবে শর্ত থাকে যে, এরূপ ক্ষেত্রে বিসিএস পরীক্ষার আবেদনপত্র জমাদানের শেষ তারিখের মধ্যে তার সকল লিখিত পরীক্ষা সম্পন্ন হওয়ার প্রমাণপত্র আবেদনের সাথে সংযুক্ত করতে হবে।
+
+            <br>
+            <br>
+
+            (৩) উপ-বিধি (২) এ উল্লেখিত আবেদনপত্র সাময়িকভাবে গ্রহণ করা হবে এবং এরূপ ক্ষেত্রে সংশ্লিষ্ট প্রার্থীকে অবতীর্ণ প্রার্থী হিসেবে বিবেচনা করা হবে।
+
+            <br>
+            <br>
+
+            (৪) অবতীর্ণ প্রার্থীকে তার মৌখিক পরীক্ষার নির্ধারিত তারিখের পূর্বে যথাশীঘ্র সম্ভব বিশ্ববিদ্যালয় হতে অর্জিত প্রয়োজনীয় শিক্ষাগত যোগ্যতা অর্জনের মূল অথবা সাময়িক সনদ কমিশনে দাখিল করতে হবে।
+
+            <br>
+            <br>
+
+            (৫) এই বিধির অধীন আবেদনকারী প্রার্থীকে পরীক্ষায় অংশগ্রহণের জন্য তার আবেদনপত্রের সাথে উক্তরূপ শিক্ষাগত পরীক্ষায় অংশগ্রহণের প্রমাণস্বরূপ উক্ত পরীক্ষার প্রবেশপত্র এবং বিশ্ববিদ্যালয় কর্তৃপক্ষ কর্তৃক প্রদত্ত পরীক্ষা শুরু ও শেষ হওয়ার তারিখ সংবলিত প্রত্যয়নপত্র অবশ্যই জমা প্রদান করতে হবে।</p>
+
+            <br>
+            <br>
+
+            <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">বয়সসীমা</h2>
+
+            <br>
+
+            <p>(ক) বাংলাদেশ সিভিল সার্ভিস এর সকল ক্যাডারের চাকরিতে প্রবেশের ক্ষেত্রে সর্বোচ্চ বয়সসীমা হইবে ৩২ (বত্রিশ) বৎসর;
+
+              <br>
+
+            (খ) বাংলাদেশ সিভিল সার্ভিস এর আওতা বহির্ভূত সকল সরকারি চাকরিতে প্রবেশের ক্ষেত্রে সর্বোচ্চ বয়সসীমা হইবে ৩২ (বত্রিশ) বৎসর;</p>
+            <br>
+
+            <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">নাগরিকত্ব</h2>
+
+            <br>
+
+            <p>(১) বাংলাদেশের নাগরিক নয় এমন কোন প্রার্থী পরীক্ষায় অংশগ্রহণের জন্য যোগ্য বলে বিবেচিত হবেন না।
+
+              <br>
+              <br>
+
+            (২) সরকারের পূর্বানুমতি ব্যতিরেকে কোন প্রার্থী কোন বিদেশী নাগরিককে বিয়ে করে থাকলে বা বিয়ে করতে প্রতিজ্ঞাবদ্ধ হয়ে থাকলে তিনি পরীক্ষায় অংশগ্রহণের যোগ্য বলে বিবেচিত হবেন না।</p>
+
+            <br>
+
+            <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">শারীরিক যোগ্যতা</h2>
+
+            <br>
+
+            <p>মেডিকেল বোর্ড কোন প্রার্থীকে স্বাস্থ্যগতভাবে যোগ্য ঘোষণা না করলে এবং প্রার্থী এমন কোন শারীরিক বিকলতায় ভুগছেন না যা তাকে মনোনীত ক্যাডার পদে দায়িত্ব পালনে কোন বাধা সৃষ্টি করতে পারে, মেডিকেল বোর্ড এরূপ প্রত্যয়ন না করলে উক্ত প্রার্থী ক্যাডার পদে নিয়োগের জন্য যোগ্য বিবেচিত হবেন না। সঠিকভাবে স্বাস্থ্যগত পরীক্ষা সম্পন্ন করাও কোন ক্যাডার পদে নিয়োগের নিশ্চয়তা প্রদান করে না।</p>
+
+            <br>
+
+            <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">চাকরিরত প্রার্থীদের ক্ষেত্রে</h2>
+
+            <br>
+
+            <p>প্রজাতন্ত্রের কর্মে অথবা স্থানীয় কর্তৃপক্ষের অধীন চাকরিরত প্রার্থীগণের মধ্যে যাদের পরীক্ষায় অংশগ্রহণের যোগ্যতা আছে তারা নিয়োগকারী কর্তৃপক্ষ কর্তৃক অনুমতিপ্রাপ্ত হলে পরীক্ষায় অংশগ্রহণ করতে পারবেন।</p>
+
+            <br>
+
+            <h2 class=" text-[28px] text-red-600 font-hindi-bold font-bold">যোগ্যতা সম্পর্কে বিস্তারিত জানতে BCS Recruitment Rule 2024</h2>
+
+            <br>
+
+            <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">নিয়োগ প্রক্রিয়া:</h2>
+
+            <br>
+
+            <p>বিসিএস (বয়স, যোগ্যতা ও সরাসরি নিয়োগের জন্য পরীক্ষা) বিধিমালা-২০১৪-এর বিধান অনুযায়ী বাংলাদেশ সিভিল সার্ভিসে উপযুক্ত প্রার্থী মনোনয়নের উদ্দেশ্যে সরকারি কর্ম কমিশন নিম্নোক্ত ৩ স্তর বিশিষ্ট নিয়োগ পরীক্ষা গ্রহণ করে থাকে</p>
+
+            <br>
+
+            <div class="para">
+
+                <p><span class="font-bold">প্রথম স্তরঃ</span> ২০০ নম্বরের MCQ Type Preliminary Test ।</p>
+
+                <br>
+
+                <p><span class="font-bold">দ্বিতীয় স্তরঃ</span> প্রিলিমিনারি টেস্টে কৃতকার্য প্রার্থীদের জন্য ৯০০ নম্বরের লিখিত পরীক্ষা।</p>
+
+                <br>
+            
+                <p><span class="font-bold">তৃতীয় স্তরঃ</span> লিখিত পরীক্ষায় কৃতকার্য প্রার্থীদের জন্য ১০০ নম্বরের মৌখিক পরীক্ষা।</p>
+
+                <br>
+
+                <p>বাংলাদেশ গেজেটে ১৩ নভেম্বর ২০১৮ তারিখে বাংলাদেশ সিভিল সার্ভিস (ইকোনমিক) ক্যাডারকে বাংলাদেশ সিভিল সার্ভিস (প্রশাসন) ক্যাডারের সাথে একীভূত করার পর থেকে সর্বমোট ২৬ টি ক্যাডারে বিসিএস-এ নিয়োগ দেয়া হয়ে থাকে।</p>
+
+                <br>
+
+                <h2 class=" text-[25px] font-hindi">বিসিএস-এর ২৬টি ক্যাডারের নাম (ইংরেজি বর্ণমালার ক্রমানুসারে)</h2>
+
+                <br>
+
+                <table class="w-full border border-gray-300 rounded-lg overflow-hidden">
+          <thead>
+            <tr class="bg-gray-200 text-gray-700">
+              <th class="border px-4 py-2">ক্রমিক</th>
+              <th class="border px-4 py-2">সিভিল সার্ভিস</th>
+              <th class="border px-4 py-2">ক্যাডার টাইপ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (প্রশাসন)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (কৃষি)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৩</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (আনসার)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৪</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (নিরীক্ষা ও হিসাব)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৫</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (সমবায়)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৬</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (শিক্ষা ও আইন)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৭</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পরিবার পরিকল্পনা)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৮</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (মৎস্য)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৯</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (খাদ্য)</td>
+              <td class="border px-4 py-2">সাধারণ এবং কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১০</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১১</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (বন)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১২</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (সাধারণ শিক্ষা)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৩</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (স্বাস্থ্য)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৪</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (তথ্য)</td>
+              <td class="border px-4 py-2">সাধারণ এবং কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৫</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পশু সম্পদ)</td>
+              <td class="border px-4 py-2">সাধারণ এবং কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৬</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পুলিশ)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৭</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (ডাক)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৮</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (জনস্বাস্থ্য প্রকৌশল)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১৯</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (গণপূর্ত)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২০</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (রেলওয়ে প্রকৌশল)</td>
+              <td class="border px-4 py-2">কারিগরি/পেশাগত ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২১</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২২</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২৩</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২৪</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২৫</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২৬</td>
+              <td class="border px-4 py-2">বাংলাদেশ সিভিল সার্ভিস (পররাষ্ট্র)</td>
+              <td class="border px-4 py-2">সাধারণ ক্যাডার</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br>
+        <br>
+
+                <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">প্রথম ধাপ- MCQ Type Preliminary Test</h2>
+
+                <p>শূন্য পদের তুলনায় প্রার্থী সংখ্যা বিপুল হওয়ায় লিখিত পরীক্ষার মাধ্যমে উপযুক্ত প্রার্থী বাছাই-এর জন্য বিসিএস (বয়স, যোগ্যতা ও সরাসরি নিয়োগের জন্য পরীক্ষা) বিধিমালা-২০১৪-এর বিধি-৭ অনুযায়ী বাংলাদেশ সরকারী কর্ম কমিশন ২০০ নম্বরের MCQ Type প্রিলিমিনারি টেস্ট গ্রহণ করে থাকে। ৩৪তম বিসিএস পরীক্ষা পর্যন্ত ১০০ নম্বরে প্রিলিমিনারি টেস্ট গ্রহণ করা হতো। বিসিএস পরীক্ষা বিধিমালা-২০১৪-এর বিধানমতে ৩৫তম বিসিএস পরীক্ষা হতে ২০০ নম্বরের ২ ঘণ্টা সময়ে ১০টি বিষয়ের উপর MCQ Type প্রিলিমিনারি টেস্ট গ্রহণের ব্যবস্থা প্রবর্তন করা হয়েছে।</p>
+
+                <br>
+
+                <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">প্রিলিমিনারি টেস্ট-এর বিষয় ও নম্বর বণ্টন</h2>
+
+                <table class="w-full border border-gray-300 rounded-lg overflow-hidden">
+          <thead>
+            <tr class="bg-gray-200 text-gray-700">
+              <th class="border px-4 py-2">ক্রমিক</th>
+              <th class="border px-4 py-2">বিষয়ের নাম</th>
+              <th class="border px-4 py-2">নম্বর বণ্টন</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১</td>
+              <td class="border px-4 py-2">বাংলা ভাষা ও সাহিত্য</td>
+              <td class="border px-4 py-2 text-center">৩৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২</td>
+              <td class="border px-4 py-2">ইংরেজি ভাষা ও সাহিত্য</td>
+              <td class="border px-4 py-2 text-center">৩৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৩</td>
+              <td class="border px-4 py-2">বাংলাদেশ বিষয়াবলি</td>
+              <td class="border px-4 py-2 text-center">৩০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৪</td>
+              <td class="border px-4 py-2">আন্তর্জাতিক বিষয়াবলি</td>
+              <td class="border px-4 py-2 text-center">২০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৫</td>
+              <td class="border px-4 py-2">ভূগোল (বাংলাদেশ ও বিশ্ব), পরিবেশ ও দুর্যোগ ব্যবস্থাপনা</td>
+              <td class="border px-4 py-2 text-center">১০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৬</td>
+              <td class="border px-4 py-2">সাধারণ বিজ্ঞান</td>
+              <td class="border px-4 py-2 text-center">১৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৭</td>
+              <td class="border px-4 py-2">কম্পিউটার ও তথ্য প্রযুক্তি</td>
+              <td class="border px-4 py-2 text-center">১৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৮</td>
+              <td class="border px-4 py-2">গাণিতিক যুক্তি</td>
+              <td class="border px-4 py-2 text-center">১৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৯</td>
+              <td class="border px-4 py-2">মানসিক দক্ষতা</td>
+              <td class="border px-4 py-2 text-center">১৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১০</td>
+              <td class="border px-4 py-2">নৈতিকতা, মূল্যবোধ ও সু-শাসন</td>
+              <td class="border px-4 py-2 text-center">১০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">মোট</td>
+              <td class="border px-4 py-2">---</td>
+              <td class="border px-4 py-2 text-center">২০০</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br>
+
+                <h2 class=" text-[28px] text-red-600 font-hindi-bold font-bold">প্রিলিমিনারি টেস্ট -এর বিস্তারিত সিলেবাস</h2>
+
+                <br>
+
+                <h2 class=" text-[25px] font-hindi sm:text-[28px] lg:text-[32px]">দ্বিতীয় ধাপ-লিখিত পরীক্ষা (গড় পাস নম্বর ৫০%)</h2>
+
+                <p>প্রিলিমিনারি টেস্ট-এ কমিশন কর্তৃক কৃতকার্য ঘোষিত প্রার্থীদের ৯০০ নম্বরের লিখিত পরীক্ষায় অংশগ্রহণ করতে হয়। নির্ধারিত শিক্ষাগত যোগ্যতা অনুযায়ী ২৬টি ক্যাডার সাধারণ ক্যাডার এবং কারিগরি/পেশাগত ক্যাডার এই দুই ক্যাটাগরিতে বিভক্ত।
+
+                <br>
+                <br>
+
+                ক. সাধারণ ক্যাডারের প্রার্থীদের জন্য ৯০০ নম্বরের লিখিত পরীক্ষা।
+
+                <br>
+                <br>
+
+                খ. কারিগরি/পেশাগত ক্যাডারের প্রার্থীদের ৯০০ নম্বরের লিখিত পরীক্ষা।</p>
+
+                <br>
+
+                <h3 class="font-bold">ক. সাধারণ ক্যাডারের প্রার্থীদের জন্য লিখিত পরীক্ষার বিষয়ভিত্তিক নম্বর বণ্টন</h3>
+
+                <br>
+
+                <table class="table-auto border-collapse border border-gray-300">
+          <thead>
+            <tr class="bg-gray-200 text-gray-700">
+              <th class="border px-4 py-2">ক্রমিক</th>
+              <th class="border px-4 py-2">আবশ্যিক বিষয়</th>
+              <th class="border px-4 py-2">নম্বর বণ্টন</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১</td>
+              <td class="border px-4 py-2">বাংলা ভাষা ও সাহিত্য</td>
+              <td class="border px-4 py-2 text-center">৩৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২</td>
+              <td class="border px-4 py-2">ইংরেজি ভাষা ও সাহিত্য</td>
+              <td class="border px-4 py-2 text-center">৩৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৩</td>
+              <td class="border px-4 py-2">বাংলাদেশ বিষয়াবলি</td>
+              <td class="border px-4 py-2 text-center">৩০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৪</td>
+              <td class="border px-4 py-2">আন্তর্জাতিক বিষয়াবলি</td>
+              <td class="border px-4 py-2 text-center">২০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৫</td>
+              <td class="border px-4 py-2">ভূগোল (বাংলাদেশ ও বিশ্ব), পরিবেশ ও দুর্যোগ ব্যবস্থাপনা</td>
+              <td class="border px-4 py-2 text-center">১০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৬</td>
+              <td class="border px-4 py-2">সাধারণ বিজ্ঞান</td>
+              <td class="border px-4 py-2 text-center">১৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">মোট</td>
+              <td class="border px-4 py-2">---</td>
+              <td class="border px-4 py-2 text-center">২০০</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br>
+
+                <h2 class="font-bold">খ. কারিগরি/পেশাগত ক্যাডারের প্রার্থীদের জন্য লিখিত পরীক্ষার বিষয়ভিত্তিক নম্বর বণ্টন</h2>
+
+                <br>
+
+                <table class="table-auto border-collapse border border-gray-300">
+          <thead>
+            <tr class="bg-gray-200 text-gray-700">
+              <th class="border px-4 py-2">ক্রমিক</th>
+              <th class="border px-4 py-2">আবশ্যিক বিষয়</th>
+              <th class="border px-4 py-2">নম্বর বণ্টন</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১</td>
+              <td class="border px-4 py-2">বাংলা ভাষা ও সাহিত্য</td>
+              <td class="border px-4 py-2 text-center">৩৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২</td>
+              <td class="border px-4 py-2">ইংরেজি ভাষা ও সাহিত্য</td>
+              <td class="border px-4 py-2 text-center">৩৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৩</td>
+              <td class="border px-4 py-2">বাংলাদেশ বিষয়াবলি</td>
+              <td class="border px-4 py-2 text-center">৩০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৪</td>
+              <td class="border px-4 py-2">আন্তর্জাতিক বিষয়াবলি</td>
+              <td class="border px-4 py-2 text-center">২০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৫</td>
+              <td class="border px-4 py-2">ভূগোল (বাংলাদেশ ও বিশ্ব), পরিবেশ ও দুর্যোগ ব্যবস্থাপনা</td>
+              <td class="border px-4 py-2 text-center">১০</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৬</td>
+              <td class="border px-4 py-2">সাধারণ বিজ্ঞান</td>
+              <td class="border px-4 py-2 text-center">১৫</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">মোট</td>
+              <td class="border px-4 py-2">---</td>
+              <td class="border px-4 py-2 text-center">২০০</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br>
+
+                <h2 class=" text-[28px] text-red-600 font-hindi-bold font-bold">লিখিত পরীক্ষার বিস্তারিত সিলেবাস</h2>
+
+                <br>
+
+                <h3 class="font-bold">পদ সংশ্লিষ্ট (Job-related) বিষয়ের পরীক্ষা</h3>
+
+                <p>যে সকল প্রার্থী সাধারণ ও কারিগরি/পেশাগত উভয় ক্যাডারের পদের জন্য পছন্দক্রম দেবেন, তাদেরকে সাধারণ ক্যাডারের জন্য নির্ধারিত বিষয়ের ৯০০ নম্বরের অতিরিক্ত সংশ্লিষ্ট পদ বা সার্ভিসের জন্য প্রাসংগিক বিষয়ের ২০০ নম্বরের লিখিত পরীক্ষা দিতে হয়।</p>
+
+                <br>
+
+                <h3 class="font-bold">তৃতীয় ধাপ- ১০০ নম্বরের মৌখিক পরীক্ষা (পাস নম্বর ৫০%)</h3>
+
+                <p>বিসিএস-এর লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের ১০০ নম্বরের মৌখিক পরীক্ষায় অংশগ্রহণ বাধ্যতামূলক। মৌখিক পরীক্ষায় পাশ নম্বর ৫০%।</p>
+
+                <h3>বিসিএস-পরীক্ষার সাক্ষাৎকার বোর্ড গঠন</h3>
+
+                <p>লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের উপযুক্ততা নির্ধারণের জন্য বিসিএস পরীক্ষা বিধিমালার বিধান অনুযায়ী কমিশন নিম্নোক্তভাবে মৌখিক পরীক্ষার বোর্ড গঠন করে থাকেঃ</p>
+
+                <br>
+
+                <table class="table-auto border-collapse border border-gray-300">
+          <tbody>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">১</td>
+              <td class="border px-4 py-2">কমিশনের চেয়ারম্যান/সদস্য</td>
+              <td class="border px-4 py-2 text-center">বোর্ড চেয়ারম্যান</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">২</td>
+              <td class="border px-4 py-2">সরকার কর্তৃক মনোনীত যুগ্মসচিব বা তদূর্ধ্ব পদমর্যাদার কর্মকর্তা</td>
+              <td class="border px-4 py-2 text-center">বোর্ড সদস্য</td>
+            </tr>
+            <tr class="hover:bg-gray-100">
+              <td class="border px-4 py-2 text-center">৩</td>
+              <td class="border px-4 py-2">কমিশন কর্তৃক মনোনীত বিষয়ভিত্তিক বিশেষজ্ঞ</td>
+              <td class="border px-4 py-2 text-center">বোর্ড সদস্য</td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        <div class="right-container">
+
+            <!--category Section-->
+
+    <div class="category-container mt-7 w-[90vw] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center items-center m-auto lg:w-[95vw] xl:w-[80vw] mb-10">
+
+        <!-- Card 1 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px]">
+    <img src="src/images/1745140587404.jpg" alt="#" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow max-w-[90%] m-auto justify-center items-center ">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">উত্তরণ Book Package প্রিলি, লিখিত, ভাইভা</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>প্রতিটি টপিকের মৌলিক আলোচনা ও গভীর বিশ্লেষণ</li>
+        <li>প্রয়োজনীয় উদাহরণ, চিত্র, মানচিত্র ও টেবিল সংযোজন</li>
+        <li>কঠিন বিষয় সহজ করতে ছন্দ, শর্টকাট ও কৌশল ব্যবহার</li>
+        <li>অসংখ্য ইনফোগ্রাফ, ফ্লোচার্ট ও হাইলাইটেড তথ্য</li>
+        <li>চূড়ান্ত প্রস্তুতির জন্য পর্যাপ্ত অনুশীলন, নমুনা প্রশ্ন ও মডেল টেস্ট</li>
+        <li>বাস্তব অভিজ্ঞতাভিত্তিক পরামর্শ ও পরীক্ষার পূর্ণাঙ্গ ধরন</li>
+      </ul>
+      <div class="mt-auto flex justify-center gap-3 mb-4">
+        <a href="details.html" class="py-[10px] px-[30px] sm:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+      </div>
+    </div>
+  </div>
+
+        <!-- Card 2 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px]">
+    <img src="src/images/50BCSPreliOptimum.png" alt="50 batch img" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow justify-center items-center max-w-[90%] m-auto">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">৫০তম বিসিএস প্রিলি Optimum Batch</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>বেসিক, লেকচার, প্রশ্নব্যাংক মাস্টার ক্লাস</li>
+        <li>বেসিক, ডেইলি, উইকলি, মান্থলি এক্সাম</li>
+        <li>সাবজেক্ট ফাইনাল, ফাইনাল মডেল টেস্ট</li>
+        <li>Analysis রিপোর্ট ও SMS রেজাল্ট</li>
+        <li>সার্বক্ষণিক Q & A সার্ভিস</li>
+        <li>কোর্স শুরু: ৩ অক্টোবর, ২০২৫</li>
+      </ul>
+      <div class="mt-auto flex justify-center gap-3 mb-4">
+        <a href="details.html" class="py-[10px] px-[30px] lg:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+        <a href="register.html" type="button" class=" py-[10px] px-[16px] lg:px-[25px] rounded-full text-white bg-gradient-to-r from-[#ee0000] to-[#8c0000] hover:from-[#8c0000] hover:to-[#ee0000]">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+
+             <!-- Card 3 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px]">
+    <img src="src/images/50thbcsprilioptimum.jpg" alt="50 batch img" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow justify-center items-center max-w-[90%] m-auto">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">৫০তম বিসিএস প্রিলি Optimum Batch</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>লাইভ ক্লাস: ০৩টি</li>
+        <li>লাইভ এক্সাম: ০৩টি</li>
+        <li>বেসিক টেস্ট: ০১টি</li>
+        <li>প্রতিটি ক্লাসের রিপ্লে ভিডিও</li>
+        <li>Analysis রিপোর্ট ও SMS রেজাল্ট</li>
+        <li>ফ্রি কোর্স শুরু: ২৩ সেপ্টেম্বর, ২০২৫</li>
+      </ul>
+        <div class="mt-auto flex justify-center gap-3 mb-4">
+          <a href="details.html" class="py-[10px] px-[30px] sm:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+          <a href="register.html" type="button" class=" py-[10px] px-[16px] sm:px-[25px] rounded-full text-white bg-gradient-to-r from-[#ee0000] to-[#8c0000] hover:from-[#8c0000] hover:to-[#ee0000]">Enroll Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px] lg:hidden">
+    <img src="src/images/43BCSSpecialFMT.png" alt="50 batch img" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow justify-center items-center max-w-[90%] m-auto">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">৪৯তম BCS স্পেশাল ফাইনাল মডেল টেস্ট</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>শেষ মুহূর্তের চূড়ান্ত প্রস্তুতি</li>
+        <li>ফাইনাল মডেল টেস্ট: ১৮টি</li>
+        <li>জেনারেল অংশের প্রস্তুতি</li>
+        <li>কোর্স শুরু: ২৫ সেপ্টেম্বর, ২০২৫</li>
+      </ul>
+      <div class="mt-auto flex justify-center gap-3 mb-4">
+        <a href="details.html" class="py-[10px] px-[30px] lg:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+        <a href="register.html" type="button" class=" py-[10px] px-[16px] lg:px-[25px] rounded-full text-white bg-gradient-to-r from-[#ee0000] to-[#8c0000] hover:from-[#8c0000] hover:to-[#ee0000]">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+
+  </div>
+    </div>
+
+    <!-- Button -->
+      <div class="Center flex justify-center">
+        <a href="courses.html">
+          <button
+          class="btn p-2 py-[10px] px-[40px] mb-10 mt-10 rounded-full text-white md:text-lg 
+          bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+          transition-all duration-300 ease-in-out 
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-105 hover:shadow-2xl">
+          আরও দেখুন <i class="fa-solid fa-angle-down"></i>
+      </button>
+        </a>
+      </div>
+
+            
+      </section>
+      
+
+
+
+
+
+
+      <!-- Footer Section-->
+    <footer class="bg-[#4d4d4d] font-hindi pb-6">
+
+        <div class="footerAll flex flex-col w-[90vw] m-auto pt-10 lg:flex-row lg:justify-around">
+            <div class="logo2 mb-5">
+            <a href="index.html"><img src="src/images/footer-logo.png" alt="Footer Logo Image"></a>
+        </div>
+
+        <div class="help leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Help</p>
+                <li><a class="hover:text-blue-500 transistion" href="exam_center.html">Branch List</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="terms_conditions.html">Terms & Conditions</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="contact_us.html">Contact Us</a></li>
+        </ul>
+        </div>
+
+        <div class="explore leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Explore</p>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://bpsc.gov.bd/">BPSC Link</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.udvash.com/HomePage">Udvash</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.unmesh.com/HomePage">Unmesh</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="book_correction.html">Book Correction</a></li>
+            </ul>
+        </div>
+
+        <div class="social text-white leading-[40px] mt-6">
+            <h3 class="text-white text-2xl font-bold">Get In Touch</h3>
+            <p>Address: Concord Tower (5th Floor), 14/A, 31/A, Tejkuni Para, Farmgate, Dhaka-1215.</p>
+            <p>Helpline: <a class="font-bold transistion hover:text-blue-500" href="tel:+8801521793453">+8801741291810</a></p>
+            <p>Email: <a class="font-bold transistion hover:text-blue-500" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=zayanhasantaj619@gmail.com&su=Hello&body=Hi%20there">mahidulislamjnu6@gmail.com</a></p>
+            <a href="#"><i class="fa-brands fa-facebook text-[37px] mt-4 mb-4 hover:text-blue-700 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram text-[37px] mt-4 mb-4 hover:text-orange-500 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube text-[37px] mt-4 mb-4 hover:text-red-700 transistion "></i></a>
+        </div>
+        </div>
+        <hr class="w-[90vw] m-auto border-1 border-[#a2a2a2]">
+        <div class="copyright text-[14px] w-[90vw] m-auto text-center text-white mt-4">
+            <p>Copyright © Uttoron Career & Skill Academy. All rights reserved. 2025 \\ Developed by <a class="font-bold transistion hover:text-blue-500" href="#">Mahidul Islam</a></p>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button 
+            id="scrollTopBtn"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" 
+            class="fixed bottom-6 right-6 bg-[#7b2171] text-white h-[40px] w-[40px] rounded-md shadow-lg hover:bg-pink-700 transition-all duration-500 opacity-0 pointer-events-none"
+            >
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+    </footer>
+
+    </section>
+
+    
+
+    <script src="src/js/app.js"></script>
+  </body>
+</html>

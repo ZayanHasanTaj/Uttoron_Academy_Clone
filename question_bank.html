@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="icon" type="image/png" href="src/images/favicon.png" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap" rel="stylesheet">
+
+    <title>Home - Uttoron Career &amp; Skill Academy</title>
+  </head>
+  <body class="font-poppins h-full ">
+    <!-- All Section-->
+    <section class="all-section " >
+
+      <div class="navup">
+        <nav-up>
+          <h2 class="bg-[#664ca7] text-white py-4 text-center text-[17px] sm:py-2 sm:text-[18px] z-[999]" >BCS কঠিন নয়; প্রস্তুতি যদি গোছানো হয়।</h2>
+        </nav-up>
+      </div>
+
+      <!--Nav Section-->
+<nav class=" p-2 grid lg:p-3 w-full sticky top-0 bg-white z-40 shadow-lg">
+  <div class="all-nav nav flex justify-between items-center p-2 lg:m-auto lg:w-[100vw] xl:w-[90vw]">
+    <!-- Logo -->
+    <div class="logo w-[120px] lg:w-[140px]  ">
+      <a href="index.html"><img src="src/images/logo-header-web view.png" alt="logo" /></a>
+    </div>
+
+    <!-- Sidebar -->
+    <ul id="sidebar"
+      class="fixed top-0 right-0 h-[100vh] w-[100vw] z-50 bg-gray-200 shadow-2xl 
+      flex-col justify-start items-start text-center font-[600] text-[18px] text-black 
+      transform translate-x-full transition-transform duration-500 ease-in-out
+      lg:hidden">
+      
+      <div class="sidebar-logo flex justify-between px-6 py-2 sm:p-4 items-center mx-auto mb-2 mt-2">
+        <a href="index.html"><img class="w-[100px]" src="src/images/logo-header-web view.png" alt="logo"></a>
+        <button onclick="toggleSidebar()" id="closeBtn" class="text-[28px]">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-t-2 border-white w-full"><a href="about.html">ABOUT BCS</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="courses.html">OUR COURSES</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="question_bank.html">QUESTION BANK</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="notice_Circular.html">NOTICE & CIRCULAR</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="monthly_Affairs.html">MONTHLY AFFAIRS</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full"><a href="exam_center.html">EXAM CENTER</a></li>
+      <li class="hover:bg-gray-400 p-4 sm:p-6 border-b-2 border-white w-full">
+        <i class="fa-solid fa-phone"></i> <a href="tel:+8801521793453">+8801521793453</a>
+      </li>
+    </ul>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex lg:gap-3 xl:gap-6 lg:font-[600] lg:text-[15px] xl:text-[15px] 2xl:text-[18px] lg:text-gray-700">
+      <li class="hover:text-black"><a href="about.html">About BCS</a></li>
+      <li class="hover:text-black"><a href="courses.html">Our Courses</a></li>
+      <li class="hover:text-black"><a href="question_bank.html">Question Bank</a></li>
+      <li class="hover:text-black"><a href="notice_Circular.html">Notice & Circular</a></li>
+      <li class="hover:text-black"><a href="monthly_Affairs.html">Monthly Affairs</a></li>
+      <li class="hover:text-black"><a href="exam_center.html">Exam Center</a></li>
+    </ul>
+
+    <!-- Right Side -->
+    <div class="nav-right flex lg:justify-center lg:items-center">
+      <div class="call hidden lg:block lg:text-xl lg:h-8 xl:h-10 lg:w-8 xl:w-10 xl:p-2 lg:p-1 lg:border-2 lg:border-black lg:rounded-full lg:text-[15px]">
+        <a href="tel:+8801521793453"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="join mx-2">
+        <a href="joinnow.html"><button
+            class="font-[600] text-[12px] border-2 border-[#cf1313] p-2 px-4 rounded-full hover:bg-[#cf1313] hover:text-white transition cursor-pointer lg:text-[12px] xl:text-[16px]">Join
+            Now</button></a>
+      </div>
+      <!-- Hamburger / Close Button -->
+      <button onclick="toggleSidebar()" id="menuBtn"
+        class="lg:hidden text-[28px] flex items-center transition-transform duration-300">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+        <!-- Question Bank Section -->
+         <div class="bank w-[90vw] flex flex-col justify-center items-center m-auto">
+
+            <h1 class="text-center sm:text-[32px] font-[600] py-5 hind-siliguri-bold bg-[#ed1c24] w-[60%] md:w-[40%] mt-5 rounded-md text-white">QUESTION BANK</h1>
+
+            <button class="btn1 text-center sm:text-[32px] font-[600] py-5 hind-siliguri-bold bg-[#BDB401] w-[100%] lg:w-[80%] mt-5 rounded-t-md text-white">BCS PRELI QUESTION <i class="fa-solid fa-caret-down"></i></button>
+            <div class="read-more-container w-[100%] lg:w-[80%] flex flex-col justify-center items-center m-auto text-center bg-[#FCF6EF] gap-5 border border-[#BDB401] rounded-b-md py-6">
+    
+    <div class="content1 bg-white w-[90%] shadow-2xl/30 rounded-md py-4">
+        <h2 class="font-bold text-xl mb-2 w-[95%] flex flex-col justify-center items-center m-auto">
+            48th BCS
+        </h2>
+        <p class="text-[12px] mb-2 w-[95%] flex justify-center items-center m-auto">
+            Special (Health) General Part 2025-07-18
+        </p>
+
+        <div class="popup flex flex-col justify-center items-center m-auto">
+          <a href="exam_form.html" type="button" class="bg-gradient-to-r from-[#03a200] to-[#043c00] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#043c00] hover:to-[#03a200] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi" >পরীক্ষা দিতে চাই</a>
+          <br>
+          <a href="question_Answer.html" type="button" class="bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi">উত্তরপত্র সহ প্রশ্ন দেখতে চাই</a>
+        </div>
+
+
+    </div>
+
+    <div class="content2 bg-white w-[90%] shadow-2xl/30 rounded-md py-4">
+        <h2 class="font-bold text-xl mb-2 w-[95%] flex flex-col justify-center items-center m-auto">
+            48th BCS
+        </h2>
+        <p class="text-[12px] mb-2 w-[95%] flex justify-center items-center m-auto">
+            Special (Health) General Part 2025-07-18
+        </p>
+
+        <div class="popup flex flex-col justify-center items-center m-auto">
+          <a href="exam_form.html" type="button" class="bg-gradient-to-r from-[#03a200] to-[#043c00] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#043c00] hover:to-[#03a200] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi" >পরীক্ষা দিতে চাই</a>
+          <br>
+          <a href="question_Answer.html" type="button" class="bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi">উত্তরপত্র সহ প্রশ্ন দেখতে চাই</a>
+        </div>
+
+
+    </div>
+
+    <div class="read-more-text hidden">
+        <div class="containers flex flex-col justify-center items-center gap-5">
+            <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <h2 class="font-bold text-xl mb-2 w-[95%] flex flex-col justify-center items-center m-auto">
+                48th BCS
+            </h2>
+            <p class="text-[12px] mb-2 w-[95%] flex justify-center items-center m-auto">
+                Special (Health) General Part 2025-07-18
+            </p>
+
+            <div class="popup flex flex-col justify-center items-center m-auto">
+          <a href="exam_form.html" type="button" class="bg-gradient-to-r from-[#03a200] to-[#043c00] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#043c00] hover:to-[#03a200] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi" >পরীক্ষা দিতে চাই</a>
+          <br>
+          <a href="question_Answer.html" type="button" class="bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi">উত্তরপত্র সহ প্রশ্ন দেখতে চাই</a>
+        </div>
+
+
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <h2 class="font-bold text-xl mb-2 w-[95%] flex flex-col justify-center items-center m-auto">
+                48th BCS
+            </h2>
+            <p class="text-[12px] mb-2 w-[95%] flex justify-center items-center m-auto">
+                Special (Health) General Part 2025-07-18
+            </p>
+
+            <div class="popup flex flex-col justify-center items-center m-auto">
+          <a href="exam_form.html" type="button" class="bg-gradient-to-r from-[#03a200] to-[#043c00] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#043c00] hover:to-[#03a200] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi" >পরীক্ষা দিতে চাই</a>
+          <br>
+          <a href="question_Answer.html" type="button" class="bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+        transition-all duration-300 ease-in-out
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-95 hover:shadow-2xl p-2 px-10 sm:p-3 sm:px-[150px] sm:text-xl xl:p-4 xl:text-2xl xl:px-[300px] text-white rounded-2xl font-hindi">উত্তরপত্র সহ প্রশ্ন দেখতে চাই</a>
+        </div>
+
+
+        </div>
+        </div>
+    </div>
+
+   <div class="normal">
+     <!-- Button -->
+    <button
+        class="read-more-btn p-2 py-[10px] px-[40px] rounded-full text-white md:text-lg 
+        bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+        transition-all duration-300 ease-in-out 
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-105 hover:shadow-2xl">
+        আরও দেখুন <i class="fa-solid fa-angle-down"></i>
+    </button>
+   </div>
+</div>
+
+
+<button class="btn1 text-center sm:text-[32px] font-[600] py-5 hind-siliguri-bold bg-[#8B4082] w-[100%] lg:w-[80%] mt-5 rounded-t-md text-white">BCS WRITTEN QUESTION <i class="fa-solid fa-caret-down"></i></button>
+            <div class="read-more-container w-[100%] lg:w-[80%] flex flex-col justify-center items-center m-auto text-center bg-[#FCF6EF] gap-5 border border-[#8B4082] rounded-b-md py-6">
+    
+    <div class="content1 bg-white w-[90%] shadow-2xl/30 rounded-md py-4">
+        <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+            45th BCS
+        </a>
+      
+    </div>
+
+    <div class="content2 bg-white w-[90%] shadow-2xl/30 rounded-md py-4">
+        <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+            44th BCS
+        </a>
+        
+    </div>
+
+    <div class="read-more-text hidden">
+        <div class="containers flex flex-col justify-center items-center gap-5">
+            <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                43th BCS
+            </a>
+            
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                41th BCS
+            </a>
+            
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                40th BCS
+            </a>
+            
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                38th BCS
+            </a>
+            
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                37th BCS
+            </a>
+            
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                36th BCS
+            </a>
+            
+        </div>
+        <div class="content2 bg-white shadow-2xl/30 rounded-md py-4 w-[80vw] lg:w-[65vw]">
+            <a href="exam_form.html" class="font-bold text-xl w-[95%] flex flex-col justify-center items-center m-auto">
+                35th BCS
+            </a>
+            
+        </div>
+        </div>
+    </div>
+
+   <div class="normal">
+     <!-- Button -->
+    <button
+        class="read-more-btn p-2 py-[10px] px-[40px] rounded-full text-white md:text-lg 
+        bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+        transition-all duration-300 ease-in-out 
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-105 hover:shadow-2xl">
+        আরও দেখুন <i class="fa-solid fa-angle-down"></i>
+    </button>
+   </div>
+  </div>
+
+        <div class="right-container">
+
+            <!--category Section-->
+
+    <div class="category-container mt-7 w-[90vw] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center items-center m-auto lg:w-[95vw] xl:w-[80vw] mb-10">
+
+        <!-- Card 1 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px]">
+    <img src="src/images/1745140587404.jpg" alt="#" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow max-w-[90%] m-auto justify-center items-center ">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">উত্তরণ Book Package প্রিলি, লিখিত, ভাইভা</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>প্রতিটি টপিকের মৌলিক আলোচনা ও গভীর বিশ্লেষণ</li>
+        <li>প্রয়োজনীয় উদাহরণ, চিত্র, মানচিত্র ও টেবিল সংযোজন</li>
+        <li>কঠিন বিষয় সহজ করতে ছন্দ, শর্টকাট ও কৌশল ব্যবহার</li>
+        <li>অসংখ্য ইনফোগ্রাফ, ফ্লোচার্ট ও হাইলাইটেড তথ্য</li>
+        <li>চূড়ান্ত প্রস্তুতির জন্য পর্যাপ্ত অনুশীলন, নমুনা প্রশ্ন ও মডেল টেস্ট</li>
+        <li>বাস্তব অভিজ্ঞতাভিত্তিক পরামর্শ ও পরীক্ষার পূর্ণাঙ্গ ধরন</li>
+      </ul>
+      <div class="mt-auto flex justify-center gap-3 mb-4">
+        <a href="details.html" class="py-[10px] px-[30px] sm:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+      </div>
+    </div>
+  </div>
+
+        <!-- Card 2 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px]">
+    <img src="src/images/50BCSPreliOptimum.png" alt="50 batch img" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow justify-center items-center max-w-[90%] m-auto">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">৫০তম বিসিএস প্রিলি Optimum Batch</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>বেসিক, লেকচার, প্রশ্নব্যাংক মাস্টার ক্লাস</li>
+        <li>বেসিক, ডেইলি, উইকলি, মান্থলি এক্সাম</li>
+        <li>সাবজেক্ট ফাইনাল, ফাইনাল মডেল টেস্ট</li>
+        <li>Analysis রিপোর্ট ও SMS রেজাল্ট</li>
+        <li>সার্বক্ষণিক Q & A সার্ভিস</li>
+        <li>কোর্স শুরু: ৩ অক্টোবর, ২০২৫</li>
+      </ul>
+      <div class="mt-auto flex justify-center gap-3 mb-4">
+        <a href="details.html" class="py-[10px] px-[30px] lg:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+        <a href="register.html" type="button" class=" py-[10px] px-[16px] lg:px-[25px] rounded-full text-white bg-gradient-to-r from-[#ee0000] to-[#8c0000] hover:from-[#8c0000] hover:to-[#ee0000]">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+
+             <!-- Card 3 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px]">
+    <img src="src/images/50thbcsprilioptimum.jpg" alt="50 batch img" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow justify-center items-center max-w-[90%] m-auto">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">৫০তম বিসিএস প্রিলি Optimum Batch</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>লাইভ ক্লাস: ০৩টি</li>
+        <li>লাইভ এক্সাম: ০৩টি</li>
+        <li>বেসিক টেস্ট: ০১টি</li>
+        <li>প্রতিটি ক্লাসের রিপ্লে ভিডিও</li>
+        <li>Analysis রিপোর্ট ও SMS রেজাল্ট</li>
+        <li>ফ্রি কোর্স শুরু: ২৩ সেপ্টেম্বর, ২০২৫</li>
+      </ul>
+        <div class="mt-auto flex justify-center gap-3 mb-4">
+          <a href="details.html" class="py-[10px] px-[30px] sm:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+          <a href="register.html" type="button" class=" py-[10px] px-[16px] sm:px-[25px] rounded-full text-white bg-gradient-to-r from-[#ee0000] to-[#8c0000] hover:from-[#8c0000] hover:to-[#ee0000]">Enroll Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+  <div class="flex flex-col h-full border-none rounded-[20px] shadow-xl/30 min-h-[630px] lg:hidden">
+    <img src="src/images/43BCSSpecialFMT.png" alt="50 batch img" class="rounded-t-[20px]">
+    <div class="flex flex-col flex-grow justify-center items-center max-w-[90%] m-auto">
+      <h2 class="text-[22px] font-[600] text-[#000000] py-2 hind-siliguri-bold">৪৯তম BCS স্পেশাল ফাইনাল মডেল টেস্ট</h2>
+      <ul class="list-disc list-outside text-[#4a4a4a] max-w-[90%] baloo-da-2 mb-4">
+        <li>শেষ মুহূর্তের চূড়ান্ত প্রস্তুতি</li>
+        <li>ফাইনাল মডেল টেস্ট: ১৮টি</li>
+        <li>জেনারেল অংশের প্রস্তুতি</li>
+        <li>কোর্স শুরু: ২৫ সেপ্টেম্বর, ২০২৫</li>
+      </ul>
+      <div class="mt-auto flex justify-center gap-3 mb-4">
+        <a href="details.html" class="py-[10px] px-[30px] lg:px-[40px] rounded-full text-white bg-gradient-to-r from-[#356C75] to-[#658b6f] hover:from-[#658b6f] hover:to-[#356C75]">Details</a>
+        <a href="register.html" type="button" class=" py-[10px] px-[16px] lg:px-[25px] rounded-full text-white bg-gradient-to-r from-[#ee0000] to-[#8c0000] hover:from-[#8c0000] hover:to-[#ee0000]">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+
+  </div>
+    </div>
+
+    <!-- Button -->
+      <div class="Center flex justify-center">
+        <a href="courses.html">
+          <button
+          class="btn p-2 py-[10px] px-[40px] mb-10 mt-10 rounded-full text-white md:text-lg 
+          bg-gradient-to-r from-[#ee0000] to-[#8c0000] shadow-xl/20
+          transition-all duration-300 ease-in-out 
+        hover:from-[#8c0000] hover:to-[#ee0000] hover:scale-105 hover:shadow-2xl">
+          আরও দেখুন <i class="fa-solid fa-angle-down"></i>
+      </button>
+        </a>
+      </div>
+
+            
+      </section>
+      
+
+
+
+
+
+
+      <!-- Footer Section-->
+    <footer class="bg-[#4d4d4d] font-hindi pb-6">
+
+        <div class="footerAll flex flex-col w-[90vw] m-auto pt-10 lg:flex-row lg:justify-around">
+            <div class="logo2 mb-5">
+            <a href="index.html"><img src="src/images/footer-logo.png" alt="Footer Logo Image"></a>
+        </div>
+
+        <div class="help leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Help</p>
+                <li><a class="hover:text-blue-500 transistion" href="exam_center.html">Branch List</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="terms_conditions.html">Terms & Conditions</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="contact_us.html">Contact Us</a></li>
+        </ul>
+        </div>
+
+        <div class="explore leading-[40px] mt-6">
+            <ul class="text-white">
+                <p class="text-white text-2xl font-bold">Explore</p>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://bpsc.gov.bd/">BPSC Link</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.udvash.com/HomePage">Udvash</a></li>
+                <li><a class="hover:text-blue-500 transistion" target="_blank" href="https://www.unmesh.com/HomePage">Unmesh</a></li>
+                <li><a class="hover:text-blue-500 transistion" href="book_correction.html">Book Correction</a></li>
+            </ul>
+        </div>
+
+        <div class="social text-white leading-[40px] mt-6">
+            <h3 class="text-white text-2xl font-bold">Get In Touch</h3>
+            <p>Address: Concord Tower (5th Floor), 14/A, 31/A, Tejkuni Para, Farmgate, Dhaka-1215.</p>
+            <p>Helpline: <a class="font-bold transistion hover:text-blue-500" href="tel:+8801521793453">+8801741291810</a></p>
+            <p>Email: <a class="font-bold transistion hover:text-blue-500" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=zayanhasantaj619@gmail.com&su=Hello&body=Hi%20there">mahidulislamjnu6@gmail.com</a></p>
+            <a href="#"><i class="fa-brands fa-facebook text-[37px] mt-4 mb-4 hover:text-blue-700 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram text-[37px] mt-4 mb-4 hover:text-orange-500 transistion"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube text-[37px] mt-4 mb-4 hover:text-red-700 transistion "></i></a>
+        </div>
+        </div>
+        <hr class="w-[90vw] m-auto border-1 border-[#a2a2a2]">
+        <div class="copyright text-[14px] w-[90vw] m-auto text-center text-white mt-4">
+            <p>Copyright © Uttoron Career & Skill Academy. All rights reserved. 2025 \\ Developed by <a class="font-bold transistion hover:text-blue-500" href="#">Mahidul Islam</a></p>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button 
+            id="scrollTopBtn"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" 
+            class="fixed bottom-6 right-6 bg-[#7b2171] text-white h-[40px] w-[40px] rounded-md shadow-lg hover:bg-pink-700 transition-all duration-500 opacity-0 pointer-events-none"
+            >
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+    </footer>
+
+    </section>
+
+    
+
+    <script src="src/js/app.js"></script>
+  </body>
+</html>
